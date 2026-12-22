@@ -1,0 +1,11 @@
+{
+  "description": "Illustrative terminology for fictional legal documents; not official translations.",
+  "entries": [
+    {"id":"governing_body","preferred":{"en":"Governing Body","ru":"Орган управления","kk":"Басқару органы"},"alternatives":{"en":["Management Body"],"ru":["Руководящий орган"],"kk":["Басқарушы орган"]}},
+    {"id":"digital_asset","preferred":{"en":"Digital Asset","ru":"Цифровой актив","kk":"Цифрлық актив"},"alternatives":{"en":["Digital Property"],"ru":["Цифровое имущество"],"kk":["Сандық актив"]}},
+    {"id":"public_consultation","preferred":{"en":"Public Consultation","ru":"Публичное обсуждение","kk":"Қоғамдық талқылау"},"alternatives":{"en":["Public Discussion"],"ru":["Общественная консультация"],"kk":["Ашық консультация"]}},
+    {"id":"legal_entity","preferred":{"en":"Legal Entity","ru":"Юридическое лицо","kk":"Заңды тұлға"},"alternatives":{"en":["Juridical Person"],"ru":[],"kk":[]}},
+    {"id":"effective_date","preferred":{"en":"Effective Date","ru":"Дата вступления в силу","kk":"Күшіне ену күні"},"alternatives":{"en":["Commencement Date"],"ru":[],"kk":[]}},
+    {"id":"register","preferred":{"en":"Register","ru":"Реестр","kk":"Тізілім"},"alternatives":{"en":["Registry"],"ru":[],"kk":[]}}
+  ]
+}

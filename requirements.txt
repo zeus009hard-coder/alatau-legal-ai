@@ -1,0 +1,4 @@
+# Versions tested for this release. Transitive dependencies are not locked.
+mcp==1.29.0
+python-docx==1.2.0
+pypdf==6.21.4

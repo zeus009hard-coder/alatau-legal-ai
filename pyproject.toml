@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alatau-legal-ai"
+version = "0.1.0"
+description = "Local-first multilingual legal text review toolkit and MCP server"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "mcp>=1.29,<2",
+  "python-docx>=1.2,<2",
+  "pypdf>=6.21,<7",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+[project.urls]
+Repository = "https://github.com/zeus009hard-coder/alatau-legal-ai"
+[project.scripts]
+alatau-legal-ai = "alatau_legal_ai.cli:main"
+alatau-legal-mcp = "alatau_legal_ai.server:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+alatau_legal_ai = ["data/*.json"]
